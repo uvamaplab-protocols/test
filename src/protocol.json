@@ -3,7 +3,9 @@
   "message_rules": [
     {
     "from_role": "Participant",
-    "direct_to_roles": ["Admin", "Member"]
+    "direct_to_roles": ["Admin", "Member", "Participant"],
+    "can_create_groups": true,
+    "group_member_roles": ["Participant"]
     }
   ],
   "start_flow": "flow://flows/survey1",
