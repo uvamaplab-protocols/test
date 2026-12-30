@@ -150,6 +150,13 @@
               "markcompleted": false
             },
             {
+              "text": "Web pages",
+              "icon": "/assets/home_resources.png",
+              "action": "flow://flows/web",
+              "backgroundcolor": "#1A00C2FF",
+              "markcompleted": false
+            },
+            {
               "text": "inputs!",
               "icon": "/assets/home_mindtrails.png",
               "action": "flow://flows/inputs",
