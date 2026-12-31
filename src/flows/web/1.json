@@ -1,0 +1,27 @@
+{
+  "header_text": "Web pages",
+  "header_icon": "assets/subtitle.png",
+  "elements": [
+    {
+      "type": "Text",
+      "text": "Open a page and close it again. The app then asks whether it was completed."
+    },
+    {
+      "type": "WebList",
+      "sequential": false,
+      "variable_name": "web_pages",
+      "items": [
+        {
+          "text": "Page 1",
+          "url": "https://example.org/1",
+          "complete_text": "Did you complete page 1?"
+        },
+        {
+          "text": "Page 2",
+          "url": "https://example.org/2",
+          "complete_text": "Did you complete page 2?"
+        }
+      ]
+    }
+  ]
+}
